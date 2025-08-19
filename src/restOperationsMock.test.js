@@ -74,7 +74,7 @@ describe('REST Operations with axios mocked', () => {
       // Assert
       expect(axios.post).toHaveBeenCalledTimes(1)
       expect(axios.post).toHaveBeenCalledWith(
-        'http://httpbun.org/post',
+        'https://httpbun.org/post',
         { message: '123' },
         { headers: { 'Content-Type': 'application/json' } }
       )
@@ -92,7 +92,7 @@ describe('REST Operations with axios mocked', () => {
       )
       expect(axios.post).toHaveBeenCalledTimes(1)
       expect(axios.post).toHaveBeenCalledWith(
-        'http://httpbun.org/post',
+        'https://httpbun.org/post',
         { message: '123' },
         { headers: { 'Content-Type': 'application/json' } }
       )
